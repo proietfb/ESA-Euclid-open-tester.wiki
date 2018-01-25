@@ -25,7 +25,7 @@ Other than classic digital pins (see [here](http://arduinodev.com/arduino-spi-li
 
 ## Connections and Voltage divider
 
-![alt text](img/install-spiRPI2Arduino.png)
+![alt text](https://github.com/proietfb/ESA-Euclid-open-tester/blob/master/doc/install/img/install-spiRPI2Arduino.png)
 
 Hardware side is the following: MOSI master pin is directly connected with MOSI slave pin and CLK master pin to CLK slave pin; usually if Arduino is Master we can connect SS in the remaining pins, but when it is slave SS should be connected on pin 10. On Raspberry Pi SS is connected at CE0.
 
