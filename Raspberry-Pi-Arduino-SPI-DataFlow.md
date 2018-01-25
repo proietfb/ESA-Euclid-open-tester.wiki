@@ -2,7 +2,7 @@ Messages exchange between Raspberry Pi B+ and Arduino Uno require attention due 
 
 ## Raspberry Pi SPI hardware
 
-![alt text](https://github.com/proietfb/ESA-Euclid-open-tester/blob/master/doc/user/img/img/user-masteSPIdescriptor.png)
+![alt text](https://github.com/proietfb/ESA-Euclid-open-tester/blob/master/doc/user/img/user-masteSPIdescriptor.png)
 
 Broadcom 2835 mounted on Raspberry Pi B+ use the above SPI hardware block. It is made up of an FSM (Frame Sync Mode) that if it is equal to 0 we consider RPI as master, otherwise if 1 as slave. When master mode is enabled it takes the outgoing data from a FIFO queue (16 word write),the clock rate is managed from *clock divider* registry generating the frame sync signal to delimit the serial data into individual frames to send through MOSI line; the APB (Advanced peripheral bus) define clock to use during entire communication. If data are incoming FSM/Serialized send them to another FIFO queue of 16 words size.
 
