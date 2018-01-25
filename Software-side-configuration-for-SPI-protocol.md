@@ -1,4 +1,4 @@
-Here we talk about the software side basic environment set up.
+Here we talk about the software side basic environment setup.
 
 ## RaspberryPi
 
