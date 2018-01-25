@@ -28,5 +28,3 @@ Therefore, to recreate the system I want to use a Raspberry Pi to emulate CDPU, 
 ## References:
 - [Ligori et al. Article](http://proceedings.spiedigitallibrary.org/proceeding.aspx?articleid=1894823)
 
-Go back to [summary](../summary.md).
-
