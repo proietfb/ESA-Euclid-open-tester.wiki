@@ -104,6 +104,3 @@ int spiTxRx(unsigned char txDat){
 - [Sparkfun doc](https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial#spi-on-pi);
 - [spidev doc](https://www.kernel.org/doc/Documentation/spi/spidev);
 - [Raspduino](http://robotics.hobbizine.com/raspiduino.html).
-
-
-go back to [summary](../summary.md).
