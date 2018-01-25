@@ -10,7 +10,7 @@ This type of architecture has 4 logic signals:
 4. SS: Slave Select
 (Note: if a single slave is used and its permit it, SS pin can be fixed to logic low signal.)
 
-![alt text][SPI4WIRES]
+![alt text](https://github.com/proietfb/ESA-Euclid-open-tester/blob/master/doc/user/img/user-spi-M-S.png)
 
 Master through MOSI line sends data to slave during each SPI clock cycle while slave sends infos on MISO bus.
 Usually we have full-duplex transmissions that involve two shift registers with a given bit size connected in a virtual ring topologically.
@@ -44,5 +44,3 @@ Daisy chain slave configuration uses just a SS pin but more slaves are connected
 
 ## Reference:
 - [wikipedia SPI](https://en.wikipedia.org/wiki/Serial_Peripheral_Interface_Bus)
-
-[SPI4WIRES]: ./img/user-spi-M-S.png
